@@ -1,0 +1,14 @@
+/home/fritz/Downloads/RustParentFolder/rust_practice_6/target/debug/build/serde/334cba120c8e7de4/out/serde-334cba120c8e7de4.d: /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /home/fritz/Downloads/RustParentFolder/rust_practice_6/target/debug/build/serde/a8f27a90c83342d4/out/private.rs
+
+/home/fritz/Downloads/RustParentFolder/rust_practice_6/target/debug/build/serde/334cba120c8e7de4/out/libserde-334cba120c8e7de4.rlib: /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /home/fritz/Downloads/RustParentFolder/rust_practice_6/target/debug/build/serde/a8f27a90c83342d4/out/private.rs
+
+/home/fritz/Downloads/RustParentFolder/rust_practice_6/target/debug/build/serde/334cba120c8e7de4/out/libserde-334cba120c8e7de4.rmeta: /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /home/fritz/Downloads/RustParentFolder/rust_practice_6/target/debug/build/serde/a8f27a90c83342d4/out/private.rs
+
+/home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs:
+/home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs:
+/home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs:
+/home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs:
+/home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs:
+/home/fritz/Downloads/RustParentFolder/rust_practice_6/target/debug/build/serde/a8f27a90c83342d4/out/private.rs:
+
+# env-dep:OUT_DIR=/home/fritz/Downloads/RustParentFolder/rust_practice_6/target/debug/build/serde/a8f27a90c83342d4/out

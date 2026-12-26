@@ -1,0 +1,9 @@
+/home/fritz/Downloads/RustParentFolder/rust_practice_6/target/debug/build/hyper-rustls/07d174f34a6268b9/out/hyper_rustls-07d174f34a6268b9.d: /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.11/src/lib.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.11/src/config.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.11/src/connector.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.11/src/connector/builder.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.11/src/stream.rs
+
+/home/fritz/Downloads/RustParentFolder/rust_practice_6/target/debug/build/hyper-rustls/07d174f34a6268b9/out/libhyper_rustls-07d174f34a6268b9.rmeta: /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.11/src/lib.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.11/src/config.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.11/src/connector.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.11/src/connector/builder.rs /home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.11/src/stream.rs
+
+/home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.11/src/lib.rs:
+/home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.11/src/config.rs:
+/home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.11/src/connector.rs:
+/home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.11/src/connector/builder.rs:
+/home/fritz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.11/src/stream.rs:
