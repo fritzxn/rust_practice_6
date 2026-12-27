@@ -1,3 +1,5 @@
+use std::time::Duration;
+
 use trpl::{Either, Html};
 
 async fn page_title(url: &str) -> (&str, Option<String>) {
@@ -12,7 +14,7 @@ async fn page_title(url: &str) -> (&str, Option<String>) {
 } 
 
 fn main() {
-    let args: Vec<String> = std::env::args().collect();
+    /* let args: Vec<String> = std::env::args().collect();
         trpl::block_on(async {
             let title_fut_1 = page_title(&args[1]);
             let title_fut_2 = page_title(&args[2]);
@@ -28,5 +30,103 @@ fn main() {
                 Some(title) => println!("its page title was: {title}"),
                 None => println!("it had no title"),
             }
-    })
+    }) */
+   
+   /* trpl::block_on(async {
+    trpl::spawn_task(async {
+        for i in 1..10 {
+            println!("hi number {i} from task 1");
+            trpl::sleep(Duration::from_millis(500)).await;
+        }
+    });
+    
+    for i in 1..5 {
+        println!("hi number {i} from task 2");
+        trpl::sleep(Duration::from_millis(500)).await;
+    }
+   }) */
+   /* trpl::block_on(async {
+           let handle = trpl::spawn_task(async {
+            for i in 1..10 {
+                println!("hi number {i} from the first task!");
+                trpl::sleep(Duration::from_millis(500)).await;
+            }
+        });
+
+        for i in 1..5 {
+            println!("hi number {i} from the second task!");
+            trpl::sleep(Duration::from_millis(500)).await;
+        }
+
+        handle.await.unwrap();
+    }) */
+     
+    trpl::block_on(async {   
+    let fut1 = async {
+        for i in 1..10 {
+            println!("hi number {i} from fut1");
+            trpl::sleep(Duration::from_millis(500)).await
+        }
+    };
+    
+    let fut2 = async {
+        for i in 1..5 {
+            println!("hi number {i} from fut2");
+            trpl::sleep(Duration::from_millis(500)).await;
+        }
+    };
+    
+    trpl::join(fut1, fut2).await;
+});
+
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
 }
